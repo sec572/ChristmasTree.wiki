@@ -2,7 +2,8 @@ Welcome to the ChristmasTree wiki!
 
 Sample output:
 
-`$ ./xmastree 31
+`
+$ ./xmastree 31
 
                                        *
                                       ***
@@ -22,4 +23,5 @@ Sample output:
                         *******************************
                                        |
 
-$`
+$
+`
